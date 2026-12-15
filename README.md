@@ -46,3 +46,9 @@ Requirements: Windows 10 or 11, internet connection, an API key for translation 
 Installation: open "Releases" on this page, download LektorPrevodilac_AI_Setup.exe, run it, then start LektorPrevodilac AI from the Start menu.
 
 Author: Dalibor Savić, Serbia.
+
+## Autorska prava / Copyright
+
+© 2026 Dalibor Savić. Sva prava zadržana. Besplatno za ličnu upotrebu; zabranjeno menjanje, prodaja i objavljivanje pod drugim imenom. Detalji u fajlu LICENSE.
+
+© 2026 Dalibor Savić. All rights reserved. Free for personal use; modifying, selling or publishing under another name is not allowed. See the LICENSE file.
