@@ -30,3 +30,19 @@ Windows program za prevođenje i ispravljanje teksta i za pretvaranje knjiga u z
 ## Autor
 
 Dalibor Savić, Srbija. Program je besplatan.
+
+## English
+
+LektorPrevodilac AI is a free Windows program for translating and proofreading text and for turning books into audiobooks. It is made for blind and low-vision users and works fully with the NVDA and JAWS screen readers.
+
+- Translator: translates text and whole books into Serbian using AI.
+- Proofreader: corrects badly scanned text (after OCR): letters, words and punctuation.
+- Converter: turns a book into an audiobook (WAV, FLAC or MP3) with a natural Gemini voice.
+- Opens DOCX, PDF, EPUB, SRT and TXT files, or pasted text. Remembers where it stopped, so long books can be continued later.
+- Every action has a keyboard shortcut (Alt+letter).
+
+Requirements: Windows 10 or 11, internet connection, an API key for translation and proofreading (free Groq or Cerebras, or paid ChatGPT/OpenAI) and a free Gemini key (aistudio.google.com) for audiobooks. Keys are entered in the Settings menu and stay on your computer.
+
+Installation: open "Releases" on this page, download LektorPrevodilac_AI_Setup.exe, run it, then start LektorPrevodilac AI from the Start menu.
+
+Author: Dalibor Savić, Serbia.
